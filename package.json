@@ -1,0 +1,15 @@
+{
+  "name": "@pefalne/extenso-br",
+  "version": "1.0.0",
+  "description": "Escreve números e valores em reais por extenso em português do Brasil (recibos, contratos, cheques). Sem dependências.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": ["index.js", "index.d.ts"],
+  "scripts": { "test": "node --test" },
+  "keywords": ["extenso", "numero-por-extenso", "reais", "moeda", "recibo", "portugues", "pt-br", "brasil"],
+  "author": "pefalne",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/pefalne/extenso-br.git" },
+  "publishConfig": { "registry": "https://npm.pkg.github.com" },
+  "engines": { "node": ">=18" }
+}
