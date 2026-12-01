@@ -2,7 +2,7 @@
 
 Escreve números e valores em reais **por extenso**, em português do Brasil. Serve para recibo, contrato, cheque, nota promissória e boleto. Sem dependências.
 
-[![Testes](https://img.shields.io/github/actions/workflow/status/pefalne/extenso-br/test.yml?branch=main&label=testes)](https://github.com/pefalne/extenso-br/actions) [![Versão](https://img.shields.io/github/v/release/pefalne/extenso-br?label=vers%C3%A3o&color=FFD60A)](https://github.com/pefalne/extenso-br/releases) ![Dependências](https://img.shields.io/badge/depend%C3%AAncias-0-brightgreen) [![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue)](LICENSE)
+[![CI](https://img.shields.io/github/actions/workflow/status/pefalne/extenso-br/ci.yml?branch=main&label=CI)](https://github.com/pefalne/extenso-br/actions/workflows/ci.yml) [![CodeQL](https://img.shields.io/github/actions/workflow/status/pefalne/extenso-br/codeql.yml?branch=main&label=CodeQL)](https://github.com/pefalne/extenso-br/actions/workflows/codeql.yml) [![Versão](https://img.shields.io/github/v/release/pefalne/extenso-br?label=vers%C3%A3o&color=FFD60A)](https://github.com/pefalne/extenso-br/releases) ![Dependências](https://img.shields.io/badge/depend%C3%AAncias-0-brightgreen) [![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue)](LICENSE)
 
 ![Exemplos do extenso-br](docs/exemplos.png)
 
